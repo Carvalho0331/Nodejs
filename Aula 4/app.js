@@ -1,0 +1,8 @@
+var divFunc = require("./div")
+var multFunc = require("./mult")
+var subFunc = require("./sub")
+var sumFunc = require("./sum")
+console.log(divFunc(10,2))
+console.log(multFunc(7,2))
+console.log(subFunc(57,2))
+console.log(sumFunc(16,2))
